@@ -116,7 +116,7 @@
 
 | **Simplicity & Clarity** | **Robustness & Stability** | **User Experience (UX)** |
 | :--- | :--- | :--- |
-| I write code for humans first and computers second. I focus on **maintainability and modularity**, ensuring that systems remain scalable and easy to debug. Complex problems require simple, composable solutions. | Reliability is paramount. I prioritize **type safety, predictable state management, and rigorous testing**. My goal is to build software that handles edge cases gracefully and performs consistently in production. | Technology should reduce cognitive load, not increase it. I view **thoughtful design and responsiveness** as critical components of functionality. A seamless interface enables users to achieve flow states. |
+| I write code for humans first and computers second. I focus on maintainability and modularity, it ensures systems remain scalable and easy to debug. Complex problems require simple, composable solutions. | Reliability is paramount. I prioritize type safety, predictable state management, and rigorous testing with a goal of building software that handles edge cases gracefully and performs consistently in production. | Technology should reduce cognitive load, not increase it. I view thoughtful design and responsiveness as critical components of functionality. A seamless interface enables users to achieve flow states. |
 
 <br/>
 
