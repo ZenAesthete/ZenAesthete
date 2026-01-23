@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # ⛩️ ZenAesthete
@@ -14,6 +13,7 @@
 ### ⚡ Featured Ecosystems
 
 <table width="100%">
+  <!-- ROW 1: DESCRIPTIONS -->
   <tr>
     <td width="50%" valign="top">
       <h4>🌿 <a href="https://github.com/ZenAesthete/Flourishance">Flourishance</a></h4>
@@ -22,10 +22,9 @@
         <li><b>Identity Kernel:</b> Implemented a proof-based voting logic with a 48-hour algorithmic decay score to quantify habit strength.</li>
         <li><b>AI Integration:</b> Engineered a "Chief of Staff" persona system capable of routing context to any LLM via OpenRouter API.</li>
         <li><b>System Dynamics:</b> Designed a feedback loop that adapts task recommendations based on current energy levels and time of day.</li>
-        <li><b> UX Architecture:</b> Built a "Glassmorphic" dashboard optimized for OLED screens to induce deep work flow states.</li>
+        <li><b>UX Architecture:</b> Built a "Glassmorphic" dashboard optimized for OLED screens to induce deep work flow states.</li>
         <li><b>Privacy-First:</b> Architected a local-first state management system to ensure user data remains client-side.</li>
       </ul>
-      <code>React 18</code> <code>TypeScript</code> <code>Tailwind</code> <code>LLM-Agnostic</code>
     </td>
     <td width="50%" valign="top">
       <h4>🌊 <a href="https://github.com/ZenAesthete/EizenFlow">EisenFlow</a></h4>
@@ -37,9 +36,24 @@
         <li><b>Cloud Sync:</b> Engineered an account-free sync protocol using cryptographic keys and public JSON bins.</li>
         <li><b>Modern Stack:</b> Leveraging React 19 features and direct ESM imports for a bleeding-edge, no-build capability.</li>
       </ul>
-      <code>React 19</code> <code>TypeScript</code> <code>Math.js</code> <code>Tailwind 3.4</code>
     </td>
   </tr>
+  <!-- ROW 2: TECH STACK BADGES (Aligned) -->
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/React_18-21262d?style=flat-square&logo=react" />
+      <img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript" />
+      <img src="https://img.shields.io/badge/Tailwind-21262d?style=flat-square&logo=tailwindcss" />
+      <img src="https://img.shields.io/badge/LLM_Agnostic-21262d?style=flat-square&logo=openai" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/React_19-21262d?style=flat-square&logo=react" />
+      <img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript" />
+      <img src="https://img.shields.io/badge/Math.js-21262d?style=flat-square&logo=javascript" />
+      <img src="https://img.shields.io/badge/Tailwind_3.4-21262d?style=flat-square&logo=tailwindcss" />
+    </td>
+  </tr>
+  <!-- ROW 3: DESCRIPTIONS -->
   <tr>
     <td width="50%" valign="top">
       <h4>✨ <a href="https://github.com/ZenAesthete/personal-blog">KintsugiKomorebi</a></h4>
@@ -51,19 +65,32 @@
         <li><b>Design System:</b> Crafted a bespoke typographic hierarchy and "Paper & Ink" theme using Tailwind CSS v4.</li>
         <li><b>SEO Architecture:</b> Automated metadata generation and semantic HTML structure for maximum discoverability.</li>
       </ul>
-      <code>Next.js 16</code> <code>Tailwind 4</code> <code>MDX</code> <code>Vercel</code>
     </td>
     <td width="50%" valign="top">
       <h4>🚀 <a href="#">Innovation Core</a></h4>
       <p><b>R&D and Intellectual Property.</b> Implementing high-level logic into autonomous hardware systems.</p>
       <ul>
-        <li><b>Patent Pending (IoT):</b> Engineered a closed-loop aquatic monitoring system using SVM-based anomaly detection.</li>
-        <li><b>Patent Pending (Edge AI):</b> Designed a serverless Face Recognition framework optimized for Raspberry Pi inference.</li>
+        <li><b>Patent Published (IoT):</b> Engineered a closed-loop aquatic monitoring system using SVM-based anomaly detection.</li>
+        <li><b>Patent Published (Edge AI):</b> Designed a serverless Face Recognition framework optimized for Raspberry Pi inference.</li>
         <li><b>Embedded Engineering:</b> Developed C++ firmware for ESP32 microcontrollers handling real-time sensor fusion.</li>
         <li><b>Computer Vision:</b> Deployed YOLOv5 pipelines for industrial object detection and social distancing monitoring.</li>
         <li><b>Hardware Design:</b> Modeled and 3D-printed custom enclosures using SolidWorks for physical product prototyping.</li>
       </ul>
-      <code>C++</code> <code>Python</code> <code>Edge AI</code> <code>Linux</code>
+    </td>
+  </tr>
+  <!-- ROW 4: TECH STACK BADGES (Aligned) -->
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Next.js_16-21262d?style=flat-square&logo=next.js" />
+      <img src="https://img.shields.io/badge/Tailwind_4-21262d?style=flat-square&logo=tailwindcss" />
+      <img src="https://img.shields.io/badge/MDX-21262d?style=flat-square&logo=markdown" />
+      <img src="https://img.shields.io/badge/Vercel-21262d?style=flat-square&logo=vercel" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/C++-21262d?style=flat-square&logo=c%2B%2B" />
+      <img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python" />
+      <img src="https://img.shields.io/badge/Edge_AI-21262d?style=flat-square&logo=nvidia" />
+      <img src="https://img.shields.io/badge/Linux-21262d?style=flat-square&logo=linux" />
     </td>
   </tr>
 </table>
@@ -74,9 +101,9 @@
 
 | **Architectural Core** | **Data & AI** | **Systems & Cloud** |
 | :--- | :--- | :--- |
-| ![Next.js](https://img.shields.io/badge/Next.js-21262d?style=for-the-badge&logo=next.js) | ![PyTorch](https://img.shields.io/badge/Deep_Learning-21262d?style=for-the-badge&logo=pytorch) | ![Linux](https://img.shields.io/badge/Linux-21262d?style=for-the-badge&logo=linux) |
+| ![Next.js](https://img.shields.io/badge/Next.js-21262d?style=for-the-badge&logo=next.js) | ![Deep Learning](https://img.shields.io/badge/Deep_Learning-21262d?style=for-the-badge&logo=pytorch) | ![Linux](https://img.shields.io/badge/Linux-21262d?style=for-the-badge&logo=linux) |
 | ![React](https://img.shields.io/badge/React_19-21262d?style=for-the-badge&logo=react) | ![Computer Vision](https://img.shields.io/badge/Computer_Vision-21262d?style=for-the-badge&logo=opencv) | ![Docker](https://img.shields.io/badge/Docker-21262d?style=for-the-badge&logo=docker) |
-| ![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript) | ![AI Integration](https://img.shields.io/badge/LLM_Integration-21262d?style=for-the-badge&logo=googlegemini) | ![GCP](https://img.shields.io/badge/GCP-21262d?style=for-the-badge&logo=google-cloud) |
+| ![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript) | ![LLM Integration](https://img.shields.io/badge/LLM_Integration-21262d?style=for-the-badge&logo=googlegemini) | ![GCP](https://img.shields.io/badge/GCP-21262d?style=for-the-badge&logo=google-cloud) |
 | ![Python](https://img.shields.io/badge/Python-21262d?style=for-the-badge&logo=python) | ![SQL](https://img.shields.io/badge/SQL-21262d?style=for-the-badge&logo=postgresql) | ![Jenkins](https://img.shields.io/badge/Jenkins-21262d?style=for-the-badge&logo=jenkins) |
 
 ---
@@ -84,30 +111,15 @@
 ### ⛩️ Engineering Philosophy
 
 > *"Code is not just functionality; it is the architecture of thought."*
-> 
 
 | **Simplicity & Clarity** | **Robustness & Stability** | **User Experience (UX)** |
 | :--- | :--- | :--- |
-| I write code for humans first and computers second. I focus on maintainability and modularity**, ensuring that systems remain scalable and easy to debug. Complex problems require simple, composable solutions. | Reliability is paramount. I prioritize type safety, predictable state management, and rigorous testing. My goal is to build software that handles edge cases gracefully and performs consistently in production. | Technology should reduce cognitive load, not increase it. I view thoughtful design and responsiveness as critical components of functionality. A seamless interface enables users to achieve flow states. |
+| I write code for humans first and computers second. I focus on **maintainability and modularity**, ensuring that systems remain scalable and easy to debug. Complex problems require simple, composable solutions. | Reliability is paramount. I prioritize **type safety, predictable state management, and rigorous testing**. My goal is to build software that handles edge cases gracefully and performs consistently in production. | Technology should reduce cognitive load, not increase it. I view **thoughtful design and responsiveness** as critical components of functionality. A seamless interface enables users to achieve flow states. |
 
 <br/>
 
 <p align="center">
-<i>✨🌼"Simplicity is the ultimate sophistication." — Leonardo da Vinci</i>
+<i>✨🌼 "Simplicity is the ultimate sophistication." — Leonardo da Vinci</i>
 </p>
 
 </div>
-<!--
-**ZenAesthete/ZenAesthete** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
